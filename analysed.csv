@@ -1,0 +1,5 @@
+Algorithm,Average Turn Around Time,Average Waiting Time,Average Response Time,CPU Utilisation,Throughput
+"FCFS(Priority)
+Costs",2735.6499999999855,2735.6499999999855,2730.174999999985,98.20715880859836,0.17937380604310205
+"FCFS(Priority)
+Costs",2685.65,2685.65,2680.175,100.0,0.182648401826484
